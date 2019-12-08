@@ -59,4 +59,4 @@ Update public notes for one visit for user with id equal to :userid with visit._
 
 <dd>POST        api/visits/np/:userid/:id/priv_notes
 Update private notes for one visit for user with id equal to :userid with visit._id equal to :id</dd>
-````````
+</dl>````````
