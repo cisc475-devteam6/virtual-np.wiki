@@ -1,4 +1,3 @@
-# Styling
 We used [Angular Material](https://material.angular.io/) to generate the website's theme and basic components. This page lists some general advice for keeping the styling consistent.
 
 ## Components
